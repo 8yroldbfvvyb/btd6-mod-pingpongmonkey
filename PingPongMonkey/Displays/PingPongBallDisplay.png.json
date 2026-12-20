@@ -1,0 +1,6 @@
+{
+    "PixelsPerUnit": 100,
+    "FilterMode": "Bilinear",
+    "Pivot": [0.5, 0.5],
+    "MeshType": "Tight"
+}

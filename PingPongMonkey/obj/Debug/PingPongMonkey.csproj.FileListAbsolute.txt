@@ -1,0 +1,10 @@
+C:\Users\Benjamin\Documents\BTD6 Mod Sources\PingPongMonkey\obj\Debug\PingPongMonkey.csproj.AssemblyReference.cache
+C:\Users\Benjamin\Documents\BTD6 Mod Sources\PingPongMonkey\obj\Debug\PingPongMonkey.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Benjamin\Documents\BTD6 Mod Sources\PingPongMonkey\obj\Debug\PingPongMonkey.AssemblyInfoInputs.cache
+C:\Users\Benjamin\Documents\BTD6 Mod Sources\PingPongMonkey\obj\Debug\PingPongMonkey.AssemblyInfo.cs
+C:\Users\Benjamin\Documents\BTD6 Mod Sources\PingPongMonkey\obj\Debug\PingPongMonkey.csproj.CoreCompileInputs.cache
+C:\Users\Benjamin\Documents\BTD6 Mod Sources\PingPongMonkey\bin\Debug\PingPongMonkey.deps.json
+C:\Users\Benjamin\Documents\BTD6 Mod Sources\PingPongMonkey\bin\Debug\PingPongMonkey.dll
+C:\Users\Benjamin\Documents\BTD6 Mod Sources\PingPongMonkey\obj\Debug\PingPongMonkey.dll
+C:\Users\Benjamin\Documents\BTD6 Mod Sources\PingPongMonkey\obj\Debug\refint\PingPongMonkey.dll
+C:\Users\Benjamin\Documents\BTD6 Mod Sources\PingPongMonkey\obj\Debug\ref\PingPongMonkey.dll
